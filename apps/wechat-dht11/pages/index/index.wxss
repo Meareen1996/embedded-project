@@ -1,0 +1,34 @@
+.hero { padding: 44rpx 40rpx 38rpx; background: #142c46; color: #fff; }
+.eyebrow { font-size: 24rpx; color: #b7cadf; letter-spacing: 2rpx; }
+.title { margin-top: 14rpx; font-size: 44rpx; font-weight: 600; letter-spacing: 1rpx; }
+.hero-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 30rpx; }
+.status-pill { display: flex; align-items: center; padding: 12rpx 20rpx; border-radius: 40rpx; background: #233e57; font-size: 24rpx; }
+.status-dot { width: 12rpx; height: 12rpx; margin-right: 12rpx; border-radius: 50%; background: #e5a04a; }
+.is-ok .status-dot { background: #34c6a1; }
+.sensor-label { color: #b7cadf; font-size: 23rpx; letter-spacing: 2rpx; }
+.content { padding: 30rpx 32rpx 48rpx; }
+.cards { display: flex; justify-content: space-between; }
+.metric-card { width: 48%; padding: 30rpx 26rpx 28rpx; border: 1rpx solid #e1e8ef; border-radius: 26rpx; background: #fff; }
+.metric-label { font-size: 26rpx; color: #5d7184; }
+.metric-value { margin-top: 24rpx; font-size: 78rpx; line-height: 1.2; font-weight: 600; letter-spacing: -3rpx; font-variant-numeric: tabular-nums; }
+.metric-unit { margin-top: 10rpx; font-size: 23rpx; color: #e68b4a; }
+.humidity-card .metric-unit { color: #3897c5; }
+.accent-line, .humidity-track { height: 7rpx; margin-top: 34rpx; border-radius: 8rpx; }
+.temperature-line { background: #e68b4a; width: 64rpx; }
+.humidity-track { width: 100%; background: #eaf0f5; overflow: hidden; }
+.humidity-fill { height: 100%; border-radius: 8rpx; background: #3897c5; transition: width 0.3s; }
+.sample-card { margin-top: 26rpx; padding: 30rpx 30rpx 26rpx; border: 1rpx solid #e1e8ef; border-radius: 26rpx; background: #fff; }
+.section-title { margin-bottom: 28rpx; font-size: 29rpx; font-weight: 600; }
+.row { display: flex; align-items: center; justify-content: space-between; margin-top: 20rpx; font-size: 25rpx; }
+.row-label { color: #6f8497; }
+.row-value { color: #284760; font-variant-numeric: tabular-nums; }
+.statistics { margin-top: 30rpx; padding-top: 26rpx; border-top: 1rpx solid #edf1f5; display: flex; align-items: center; }
+.stat { flex: 1; display: flex; align-items: baseline; justify-content: center; }
+.stat-number { font-size: 34rpx; font-weight: 600; }
+.stat-label { margin-left: 12rpx; color: #6f8497; font-size: 22rpx; }
+.stat-divider { width: 1rpx; height: 32rpx; background: #e1e8ef; }
+.connection-hint { margin: 30rpx 0 22rpx; text-align: center; color: #6f8497; font-size: 23rpx; }
+.refresh-button { width: 100%; background: #193b5b; color: #fff; border-radius: 18rpx; font-size: 28rpx; line-height: 90rpx; }
+.refresh-button[disabled] { background: #55718a; color: #fff; }
+.footnote { margin-top: 26rpx; text-align: center; color: #6f8497; font-size: 22rpx; }
+.secondary { margin-top: 10rpx; color: #93a3b3; }

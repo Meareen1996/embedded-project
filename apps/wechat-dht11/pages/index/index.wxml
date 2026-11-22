@@ -1,0 +1,46 @@
+<view class="page">
+  <view class="hero">
+    <view class="eyebrow">智能储物柜 · 环境监测</view>
+    <view class="title">温湿度实时数据</view>
+    <view class="hero-bottom">
+      <view class="status-pill {{status === 'ok' ? 'is-ok' : 'is-pending'}}">
+        <view class="status-dot"></view>
+        <text>{{statusText}}</text>
+      </view>
+      <text class="sensor-label">DHT11</text>
+    </view>
+  </view>
+
+  <view class="content">
+    <view class="cards">
+      <view class="metric-card temperature-card">
+        <view class="metric-label">环境温度</view>
+        <view class="metric-value">{{temperatureText}}</view>
+        <view class="metric-unit">摄氏度 °C</view>
+        <view class="accent-line temperature-line"></view>
+      </view>
+      <view class="metric-card humidity-card">
+        <view class="metric-label">相对湿度</view>
+        <view class="metric-value">{{humidityText}}</view>
+        <view class="metric-unit">百分比 %RH</view>
+        <view class="humidity-track"><view class="humidity-fill" style="width: {{humidityWidth}}%;"></view></view>
+      </view>
+    </view>
+
+    <view class="sample-card">
+      <view class="section-title">采样状态</view>
+      <view class="row"><text class="row-label">最近上报</text><text class="row-value">{{ageText}}</text></view>
+      <view class="row"><text class="row-label">采样序号</text><text class="row-value sequence">{{sequenceText}}</text></view>
+      <view class="statistics">
+        <view class="stat"><text class="stat-number">{{good}}</text><text class="stat-label">有效采样</text></view>
+        <view class="stat-divider"></view>
+        <view class="stat"><text class="stat-number">{{bad}}</text><text class="stat-label">读取失败</text></view>
+      </view>
+    </view>
+
+    <view class="connection-hint">{{detail}}</view>
+    <button class="refresh-button" bindtap="onRefreshTap" loading="{{requesting}}" disabled="{{requesting}}">立即刷新</button>
+    <view class="footnote">每 2 秒采样 · 每秒更新页面</view>
+    <view class="footnote secondary">失败或超时不显示旧数值</view>
+  </view>
+</view>

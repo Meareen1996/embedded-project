@@ -1,0 +1,15 @@
+{
+  "description": "DHT11真实采样：微信小程序通过HTTP读取Linux板",
+  "projectname": "dht11-monitor",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "appid": "touristappid",
+  "libVersion": "3.10.1",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "minifyWXML": true
+  }
+}

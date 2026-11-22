@@ -1,0 +1,4 @@
+{
+  "desc": "开发中的设备监测页面不参与搜索索引",
+  "rules": [{ "action": "disallow", "page": "*" }]
+}

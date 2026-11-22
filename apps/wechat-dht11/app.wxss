@@ -1,0 +1,8 @@
+page {
+  min-height: 100%;
+  background: #f0f4f8;
+  color: #19344f;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+view, button { box-sizing: border-box; }
+button::after { border: 0; }
