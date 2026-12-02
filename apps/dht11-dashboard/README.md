@@ -56,7 +56,14 @@ adb -s 100ask_IMX6ULL shell 'start-stop-daemon -S -b -m -p /root/dht11-dashboard
 ```
 
 脚本暂时暂停原厂 `mxapp2`，避免其时钟覆盖 framebuffer；不会修改系统启动项。
-点界面右上角 × 退出，会恢复原厂程序。
+点界面右上角 × 退出，会重启原厂界面以完整重绘 framebuffer；
+仅恢复暂停的进程会留下温湿度界面的旧画面。
+
+触摸输入使用 `/dev/input/event1`（goodix-ts）。启动脚本设置
+`QT_QPA_FB_NO_LIBINPUT=1`、`QT_QPA_FB_TSLIB=1` 和
+`TSLIB_TSDEVICE=/dev/input/event1`，沿用原厂界面的 tslib 输入方式。
+本板默认 libinput 未打开触摸设备；直接使用 evdev 时，goodix 驱动声明的
+800×480 范围又与实测 1024×600 坐标不符，导致点击位置偏移、× 无响应。
 
 查看诊断：
 

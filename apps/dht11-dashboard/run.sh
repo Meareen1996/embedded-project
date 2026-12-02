@@ -12,7 +12,16 @@ previous_ui="$(pidof mxapp2 2>/dev/null || true)"
 cleanup() {
     if [ -n "$viewer" ]; then kill "$viewer" 2>/dev/null || true; wait "$viewer" 2>/dev/null || true; fi
     if [ -n "$backend" ]; then kill "$backend" 2>/dev/null || true; wait "$backend" 2>/dev/null || true; fi
-    for pid in $previous_ui; do kill -CONT "$pid" 2>/dev/null || true; done
+    if [ -n "$previous_ui" ]; then
+        # framebuffer 不保存窗口背景；仅 CONT 会留下本界面的旧像素。
+        for pid in $previous_ui; do
+            kill -CONT "$pid" 2>/dev/null || true
+            kill -TERM "$pid" 2>/dev/null || true
+        done
+        sleep 1
+        QT_QPA_PLATFORM=linuxfb TSLIB_TSDEVICE=/dev/input/event1 \
+            start-stop-daemon -S -b -x /usr/bin/mxapp2 -- --plugin tslib:/dev/input/event1
+    fi
     rm -f run.pid
 }
 trap cleanup EXIT
@@ -32,7 +41,10 @@ case "${DHT11_BACKEND:-c}" in
         ;;
     *) echo "Unknown DHT11_BACKEND" >&2; exit 1 ;;
 esac
-QT_QPA_PLATFORM=linuxfb QT_QUICK_BACKEND=software QT_QPA_EVDEV_TOUCHSCREEN_PARAMETERS=/dev/input/event1 \
+# goodix 实际上报 1024×600 坐标，但 ABS 范围声明为 800×480；
+# 沿用原厂界面的 tslib，避免 evdev 按错误范围缩放触摸坐标。
+QT_QPA_PLATFORM=linuxfb QT_QUICK_BACKEND=software QT_QPA_FB_NO_LIBINPUT=1 \
+QT_QPA_FB_TSLIB=1 TSLIB_TSDEVICE=/dev/input/event1 \
     /usr/bin/qmlscene main.qml > qt.log 2>&1 &
 viewer=$!
 wait "$viewer"
