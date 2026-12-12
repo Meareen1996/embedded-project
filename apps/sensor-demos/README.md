@@ -6,7 +6,7 @@
 
 ## 在 VS Code 中运行
 
-1. 用 VS Code 打开 `/Users/yang/Documents/ChatGPT/linux` 文件夹。
+1. 用 VS Code 打开 `/Users/yang/Veo-FE/embedded-dev/linux-software` 文件夹。
 2. 顶部菜单选择「终端 → 运行任务」。
 3. 选择 **传感器：选择一个实验并上板运行**。
 4. 下拉选择 `als` 等项目。程序会自动编译、通过 ADB 部署、显示数据。
@@ -21,7 +21,7 @@
 先进入学习工程：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 ./scripts/sensor-demos.sh list
 ./scripts/sensor-demos.sh run all
 ```

@@ -7,7 +7,7 @@ DHT11的DATA接ESP32 IO10，3V3接3V3，GND接GND，NC留空。
 ## 1. 进入项目并检查连接
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 adb devices
 ```
 

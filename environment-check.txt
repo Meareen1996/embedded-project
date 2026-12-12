@@ -1,3 +1,5 @@
+迁移说明（2026-12-12）：当前项目位置为 /Users/yang/Veo-FE/embedded-dev/linux-software。
+下方保留迁移前的原始验收记录，其中的旧路径属于历史输出。
 
 === Linux 系统 ===
 PRETTY_NAME="Ubuntu 24.04.5 LTS"

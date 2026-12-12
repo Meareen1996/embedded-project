@@ -17,9 +17,9 @@
 在Mac终端、项目根目录执行，复用现有embedded-dev Ubuntu虚拟机交叉编译器：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 mkdir -p build/dht11-receiver
-limactl shell --workdir /Users/yang/Documents/ChatGPT/linux embedded-dev \
+limactl shell --workdir /Users/yang/Veo-FE/embedded-dev/linux-software embedded-dev \
   arm-linux-gnueabihf-gcc -std=c11 -Wall -Wextra -Werror -g -static \
   -mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard \
   apps/dht11-receiver/receiver.c -o build/dht11-receiver/receiver
@@ -212,10 +212,10 @@ main()
 在Mac输入以下命令，实际测试在Ubuntu虚拟机中执行：
 
 ```sh
-limactl shell --workdir /Users/yang/Documents/ChatGPT/linux embedded-dev \
+limactl shell --workdir /Users/yang/Veo-FE/embedded-dev/linux-software embedded-dev \
   gcc -std=c11 -Wall -Wextra -Werror -g apps/dht11-receiver/receiver.c \
   -o build/dht11-receiver/receiver-host
-limactl shell --workdir /Users/yang/Documents/ChatGPT/linux embedded-dev \
+limactl shell --workdir /Users/yang/Veo-FE/embedded-dev/linux-software embedded-dev \
   python3 tests/dht11-receiver-test.py
 ```
 

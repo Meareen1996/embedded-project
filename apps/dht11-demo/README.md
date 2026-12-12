@@ -84,8 +84,8 @@ Check only: no GPIO initialization or sensor read performed.
 先确认接线，再在 Mac 终端运行：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
-./scripts/vscode-imx6ull.sh run /Users/yang/Documents/ChatGPT/linux/apps/dht11-demo/main.c
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
+./scripts/vscode-imx6ull.sh run /Users/yang/Veo-FE/embedded-dev/linux-software/apps/dht11-demo/main.c
 adb -s 100ask_IMX6ULL shell -t '/root/embedded-project/current-program --read'
 ```
 
@@ -114,7 +114,7 @@ adb -s 100ask_IMX6ULL shell 'dmesg | tail -40'
 ## 资料与验证状态
 
 - 下载资料中的模块测试手册：2.4、附录一、附录二。
-- `dht11.zip` 内的 `irda_dht11_ds18b20原理图.pdf`：确认插座与上拉。
+- `dht11.zip` 中的原理图，解压后保存为 `tmp/dht11/irda-dht11-ds18b20-schematic.pdf`：确认插座与上拉。
 - [配套GPIO编号](https://github.com/100askTeam/arduino-imx6ull/blob/master/libraries/LED/src/gpio.h)。
 - [配套DHT11驱动接口定义](https://github.com/100askTeam/arduino-imx6ull/blob/master/libraries/DHT11/src/dht11.h)。
 - [配套DHT11调用方式](https://github.com/100askTeam/arduino-imx6ull/blob/master/libraries/DHT11/src/dht11.cpp)。

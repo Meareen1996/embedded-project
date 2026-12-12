@@ -264,8 +264,8 @@ send_reply已将内容加入连接的输出缓冲区。
 在Mac终端输入：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
-limactl shell --workdir /Users/yang/Documents/ChatGPT/linux embedded-dev bash scripts/build-dht11-http.sh
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
+limactl shell --workdir /Users/yang/Veo-FE/embedded-dev/linux-software embedded-dev bash scripts/build-dht11-http.sh
 ```
 
 脚本在Ubuntu虚拟机中编译固定版本Libevent 2.1.13，并校验下载包SHA256。
@@ -323,7 +323,7 @@ Python旧版仍保留，回退前先停止C后台和现有界面，再以DHT11_B
 ## 10. 测试与资料
 
 ```sh
-limactl shell --workdir /Users/yang/Documents/ChatGPT/linux embedded-dev python3 tests/dht11-http-test.py
+limactl shell --workdir /Users/yang/Veo-FE/embedded-dev/linux-software embedded-dev python3 tests/dht11-http-test.py
 ```
 
 该测试运行真实C后台，通过伪终端和HTTP验证：分段/合并/CRLF、非法和重复数据、超长/NUL恢复、

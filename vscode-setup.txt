@@ -2,7 +2,7 @@ I.MX6ULL Linux 的 VS Code 开发环境
 
 1. 独立配置文件
 在 VS Code 左下角齿轮 -> 配置文件 -> 导入配置文件，选择：
-/Users/yang/Documents/ChatGPT/linux/.vscode/IMX6ULL.code-profile
+/Users/yang/Veo-FE/embedded-dev/linux-software/.vscode/IMX6ULL.code-profile
 创建并使用 I.MX6ULL Linux 配置文件。它只推荐 C/C++ 和中文界面扩展。
 如果已经有同名配置文件，切换到该配置即可。
 STM32 配置用于 STM32 项目；本目录使用 I.MX6ULL Linux 配置。
@@ -52,5 +52,5 @@ Linux ARM32 头文件来自 Ubuntu，缓存于 build/vscode-sysroot，不提交�
 7. 终端等价命令（Mac）
 ./scripts/vscode-imx6ull.sh build "$PWD/apps/light-monitor/test.c"
 ./scripts/vscode-imx6ull.sh run "$PWD/apps/light-monitor/test.c"
-实际项目目录应先 cd /Users/yang/Documents/ChatGPT/linux。
+实际项目目录应先 cd /Users/yang/Veo-FE/embedded-dev/linux-software。
 学习中的 test.c 若尚未写完，报编译错误是正常现象，按报错逐步学习修正。

@@ -15,10 +15,10 @@ brew install --cask android-platform-tools
 
 重复实验：以下命令全部在 Mac 终端输入
 
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 limactl start embedded-dev
 adb devices
-limactl shell embedded-dev bash /Users/yang/Documents/ChatGPT/linux/scripts/build-imx6ull-hello.sh
+limactl shell embedded-dev bash /Users/yang/Veo-FE/embedded-dev/linux-software/scripts/build-imx6ull-hello.sh
 adb -s 100ask_IMX6ULL shell 'mkdir -p /root/linux-hello'
 adb -s 100ask_IMX6ULL push build/imx6ull/hello /root/linux-hello/hello
 adb -s 100ask_IMX6ULL shell 'chmod +x /root/linux-hello/hello && /root/linux-hello/hello yang'

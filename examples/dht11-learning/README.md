@@ -64,7 +64,7 @@ float humidity = sensor.readHumidity(true);
 编译学习版（只生成文件，不烧录）：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 arduino-cli compile --fqbn esp32:esp32:esp32s3:FlashSize=16M,PSRAM=disabled,CDCOnBoot=default --output-dir build/dht11-learning examples/dht11-learning/01_esp32
 ```
 

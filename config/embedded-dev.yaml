@@ -10,7 +10,7 @@ memory: 4GiB
 disk: 40GiB
 mountType: virtiofs
 mounts:
-  - location: /Users/yang/Documents/ChatGPT/linux
+  - location: /Users/yang/Veo-FE/embedded-dev
     writable: true
 containerd:
   system: false

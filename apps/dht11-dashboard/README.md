@@ -31,7 +31,7 @@ USB转串口的 DTR/RTS 接自动下载电路，采集时清除这两条控制�
 ## 构建与检查
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 arduino-cli lib install 'DHT sensor library@1.4.6'
 arduino-cli compile --fqbn esp32:esp32:esp32s3:FlashSize=16M,PSRAM=disabled,CDCOnBoot=default --output-dir build/esp32-dht11 apps/esp32-link/esp32_link
 c++ -std=c++11 -Wall -Wextra -Werror -I tests/stubs tests/esp32-link-parser.cpp -o /tmp/esp32-parser-test

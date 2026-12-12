@@ -23,7 +23,7 @@ ESP32 程序使用 UART0 经这颗芯片收发。ESP32 是应用层的采集／�
 Mac 已安装 Arduino CLI 和 `esp32:esp32` 3.3.11：
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 arduino-cli compile --fqbn esp32:esp32:esp32s3:FlashSize=16M,PSRAM=disabled,CDCOnBoot=default --output-dir build/esp32-dht11 apps/esp32-link/esp32_link
 c++ -std=c++11 -Wall -Wextra -Werror -I tests/stubs tests/esp32-link-parser.cpp -o /tmp/esp32-parser-test
 /tmp/esp32-parser-test

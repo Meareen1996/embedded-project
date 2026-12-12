@@ -22,7 +22,7 @@ DHT11 → ESP32 → USB串口 → Linux C后台
 ## 2. 在Mac终端检查HTTP
 
 ```sh
-cd /Users/yang/Documents/ChatGPT/linux
+cd /Users/yang/Veo-FE/embedded-dev/linux-software
 adb devices
 adb -s 100ask_IMX6ULL shell '/root/dht11-receiver/service.sh status'
 adb -s 100ask_IMX6ULL shell 'curl -sS http://127.0.0.1:8088/data'
@@ -62,7 +62,7 @@ curl -sS http://127.0.0.1:18088/data
 
 ```sh
 /Applications/wechatwebdevtools.app/Contents/MacOS/cli open \
-  --project /Users/yang/Documents/ChatGPT/linux/apps/wechat-dht11 --lang zh
+  --project /Users/yang/Veo-FE/embedded-dev/linux-software/apps/wechat-dht11 --lang zh
 ```
 
 也可以在微信开发者工具中导入本目录，作为小程序工程打开，使用游客模式。
