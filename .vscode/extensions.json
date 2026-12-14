@@ -1,6 +1,6 @@
 {
   "recommendations": [
-    "ms-vscode.cpptools",
+    "llvm-vs-code-extensions.vscode-clangd",
     "ms-ceintl.vscode-language-pack-zh-hans"
   ]
 }

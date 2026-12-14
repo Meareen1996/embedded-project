@@ -4,14 +4,14 @@
   "cmake.environment": {
     "PATH": "${env:PATH}"
   },
-  "C_Cpp.intelliSenseEngine": "default",
+  "C_Cpp.intelliSenseEngine": "disabled",
   "C_Cpp.formatting": "clangFormat",
   "C_Cpp.clang_format_style": "file",
   "C_Cpp.clang_format_fallbackStyle": "LLVM",
-  "C_Cpp.errorSquiggles": "enabled",
+  "C_Cpp.errorSquiggles": "disabled",
   "C_Cpp.default.configurationProvider": "",
   "[c]": {
-    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
     "editor.formatOnSave": true,
     "editor.formatOnSaveMode": "file",
     "editor.tabSize": 4,
@@ -19,7 +19,7 @@
     "editor.detectIndentation": false
   },
   "[cpp]": {
-    "editor.defaultFormatter": "ms-vscode.cpptools",
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
     "editor.formatOnSave": true,
     "editor.formatOnSaveMode": "file",
     "editor.tabSize": 4,
@@ -31,7 +31,7 @@
   "files.insertFinalNewline": true,
   "files.associations": {
     "*.c": "c",
-    "*.h": "c"
+    "*.ino": "cpp"
   },
   "terminal.integrated.defaultProfile.osx": "Mac · zsh",
   "terminal.integrated.profiles.osx": {
@@ -60,5 +60,11 @@
   "files.watcherExclude": {
     "**/build/**": true,
     "**/tmp/**": true
-  }
+  },
+  "clangd.path": "/usr/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--header-insertion=never",
+    "--compile-commands-dir=${workspaceFolder}/build/clangd"
+  ]
 }

@@ -1,0 +1,8 @@
+CompileFlags:
+  CompilationDatabase: build/clangd
+---
+# Host tests include fake DHT/Serial implementations; keep them out of firmware lookup.
+If:
+  PathMatch: tests/.*
+Index:
+  Background: Skip
